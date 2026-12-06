@@ -1,2 +1,0 @@
-PDF.js 4.10.38 (build "legacy", Mozilla, Apache-2.0) — usado para pré-visualizar os guias PDF dentro do site.
-Ficheiros servidos tal como estão; não precisam de npm nem de build. Para actualizar, substitua pdf.min.mjs e pdf.worker.min.mjs pela mesma versão do pacote pdfjs-dist (pasta legacy/build).
